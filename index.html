@@ -68,7 +68,7 @@ button{font:inherit;color:inherit}
 @media(max-width:700px){.dlg-in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.dlg-nav{flex-direction:row;overflow-x:auto}.srch input{width:130px}}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#e2b552;color:#1a1205;font-weight:700;padding:10px 18px;border-radius:999px;z-index:40}
 .mapctl{position:absolute;left:12px;top:52px;display:flex;gap:6px;flex-wrap:wrap}.laymenu{position:absolute;top:46px;left:0;background:#101a24;border:1px solid var(--gold);border-radius:10px;padding:8px 12px;z-index:6;min-width:200px}.laymenu label{display:flex;gap:8px;align-items:center;min-height:36px;cursor:pointer}
-.mini{position:absolute;left:12px;bottom:84px;width:180px;height:140px;background:#0c1319e8;border:1px solid var(--gold);border-radius:8px;cursor:pointer}
+.mini{position:absolute;right:12px;bottom:84px;width:180px;height:140px;background:#0c1319e8;border:1px solid var(--gold);border-radius:8px;cursor:pointer}
 @media(max-width:700px){.mini{display:none}}
 .hlist li{cursor:pointer}.hlist li:hover{background:#1c2a38}
 table.xt{width:100%;border-collapse:collapse;font-size:14px}.xt th{text-align:left;color:var(--mu);font-weight:600;cursor:pointer;border-bottom:1px solid var(--ln);padding:6px}.xt td{padding:6px;border-bottom:1px solid #22313f}.xt td.n{text-align:right;font-variant-numeric:tabular-nums}
@@ -213,7 +213,8 @@ table.xt{width:100%;border-collapse:collapse;font-size:14px}.xt th{text-align:le
         <li><b>Base map:</b> GIFT City's official master plan, as printed on page 10 of the GIFTCL brochure, with its GIFT SEZ boundary and GIFT notified boundary. I used a vector copy of the same plan from Wikimedia Commons (by DSP2092, CC BY-SA 4.0). I checked it against the brochure page, and the outline, SEZ line and labels match.</li>
         <li><b>Scale:</b> the plan's outline is set to the official 358.4 ha (886 acres), giving 3.58 m per plan pixel. Two towers with known positions imply 3.52 m, which agrees within 2%. Each hex is 144 m corner to corner (72 m from centre to corner), about 1.35 ha. North is up to within about 5°.</li>
         <li><b>Zones:</b> a tile is SEZ if its centre falls inside the plan's SEZ line. As drawn, that line encloses about 94 ha, against the gazetted 105.4 ha, probably because it follows the inner edge of the boundary roads. So edge tiles can go either way.</li>
-        <li><b>Buildings:</b> a tower appears only where official addresses (IFSCA approval minutes, exchange directories, annual reports, university registrations) put named tenants at a master-plan block number. Open a building to see who's inside, with unit numbers and a source for each. The tenant lists are a sample from public filings, not complete.</li>
+        <li><b>Buildings and firms:</b> on 30 December 2026 I read IFSCA's Directory of Regulated Entities, which gives a registered address for every licensed entity. I left out 563 jewellers and 360 gold-import quota holders located across India, about 470 fund schemes (products, not offices; their managers are counted), and surrendered or cancelled licences. That left 989 entries. I read the building and block from each address and merged firms holding several licences, giving 785 firms; 780 of them sit in 14 buildings on the map. The other 5 name a block or tower the plan doesn't label, and 27 more entries were registered outside GIFT City, had no address or named no building. Both groups are listed under "Not mapped". Each firm is counted once, under its main licence.</li>
+        <li><b>Positions:</b> buildings whose label is printed on the master plan (13-B, 14-A, 12-A, 15-B, 15-C) sit on the hex nearest that label. For the others, the plan labels only the block, so the hex within the block is approximate, and the building view says so. Tower height follows the number of firms, except where the real floor count is known.</li>
         <li><b>What is artwork:</b> the countryside, trees, the river's width and the tower drawings are decoration. Meaning sits only in hex colour (zone), the two boundary lines, the block numbers, and the position of each building and utility. Building counts and growth figures stay in the panels, with their sources.</li>
         <li>Civ mapping: <b>Gold</b> is banking assets, <b>Production</b> is exchange turnover, <b>Trade</b> is leased aircraft and ship assets, <b>Science</b> is the university campuses, and <b>Population</b> is the reported workforce.</li>
       </ul>
@@ -268,6 +269,9 @@ fcnr:["Business Today, Uday Kotak on GIFT IFSC FCNR(B) deposits (3 Sep 2026)","h
 trib:["Tribune / ANI, GIFT City emerges as hotspot for global finance (11 Jun 2026): $111B banking, 217 FMEs, 360 schemes, $39B commitments (Mar 2026)","https://www.tribuneindia.com/news/business/gift-city-emerges-as-hotspot-for-global-finance-treasury-and-investments/"],
 lapaas:["Lapaas Voice, GIFT City bank assets surge 60% to $193 billion (Oct 2026)","https://lapaasvoice.com/gift-city-bank-assets-surge-60-to-193-billion-as-indias-financial-hub-expands/"],
 the:["Times Higher Education, Deakin's landmark India campus (opened to students in July 2024)","https://timeshighereducation.com/news/deakins-landmark-india-campus-seeks-help-tackle-unemployment"],
+dir:["IFSCA Directory of Regulated Entities: registered addresses of 989 entities, read 30 December 2026","https://ifsca.gov.in/DirectoryList"],
+ifscaC:["IFSCA, Contact Us: IFSCA HQ, Block 12-B, Zone 1, Road 1A, GIFT SEZ","https://ifsca.gov.in/ContactUs"],
+pibHQ:["PIB, PM lays foundation stone of IFSCA headquarters at GIFT City (29 July 2022)","https://pib.gov.in/PressReleasePage.aspx?PRID=1846285"],
 abans:["Tofler (MCA records), Abans Global Broking (IFSC): registered office Unit 420, Signature Building","https://tofler.in/abans-global-broking-ifsc-private-limited/company/U65999GJ2016PTC094775"],
 qubS:["Queen's University Belfast, GIFT City scholarships (January 2026 intake)","https://www.qub.ac.uk/home/india/scholarships"],
 cov:["Coventry University news, in-principle approval for a GIFT City campus (April 2025)","https://www.coventry.ac.uk/news/2025/coventry-university-india-campus-gift-city/"],
@@ -340,36 +344,835 @@ const ext=(P,dx,dy)=>[P[0]+dx,P[1]+dy];
 const RIVX=[ext(offs(WEST,.15)[0],2,14),...RIV,ext(offs(WEST,6)[0],-3,14)];
 
 // ---------- buildings at the block numbers in their tenants' official addresses ----------
+const SECN={B:['Banks','Banks','bank','#e2b552'],C:['Brokers, advisers & market intermediaries','Brokers','ex','#5b9bd5'],F:['Fund managers','Funds','tw','#a58cf0'],I:['Insurers & insurance brokers','Insurers','pal','#3fbfae'],L:['Aircraft & ship lessors','Lessors','met','#e07b39'],T:['Treasury centres & finance companies','Treasury','dat','#d9a066'],S:['TechFin, ancillary & BATF services','Services','soc','#9fadb8'],M:['Bullion & metals','Bullion','gold','#f0d264'],E:['Exchanges, clearing & depositories','Exchanges','ex','#5fd0f0'],P:['Payments','Payments','dat','#7fc27a'],U:['Universities','Campus','uni','#8fb3dd'],G:['Global in-house centres','GIC','soc','#c9b8ee'],X:['FinTech sandbox','Sandbox','soc','#e06c9f']};
+const DIRRAW=`acc1|AWM Broking|C|FF-14
+acc1|Activate GIFT Manager|F|GA07
+acc1|Aequitas Investments|F|FF-06
+acc1|Akssai|S|GB-11
+acc1|Ali Capital Management|F|FF11
+acc1|Ambit Investment Advisors|F|FF-1
+acc1|Anubhuti Advisors|F|
+acc1|Arika Capital Advisor|F|FF-26
+acc1|Athena Shipping|L|GB-25
+acc1|Auxano Capital|F|GA-08
+acc1|Avanse Global Finance|IT|
+acc1|Awp P&C S.A|I|GB-V2
+acc1|Calibrium Capital|F|CB-46
+acc1|Canara HSBC Life Insurance Company|I|GA-T1
+acc1|Caravella Asset Management|F|GA-34
+acc1|Care Health Insurance|I|
+acc1|Carnelian Asset Management and Advisors|F|GA-04
+acc1|Carpediem Advisors|F|
+acc1|Centre Court Capital Fund Managers|F|GB21
+acc1|Chiratae Ventures Offshore Manager|F|GA-07
+acc1|Crest Finserv GIFT City|S|FF-29
+acc1|Cygnet FinTech|S|
+acc1|Deloitte India GIFT City|S|
+acc1|Edme Global Capital|T|GA28
+acc1|Fiducrest Advisors|F|FF-53
+acc1|FME 108 Advisors|F|
+acc1|Foresee Shipping|L|
+acc1|Gyandeep Stocks|C|GB-14
+acc1|Gallagher Insurance Brokers|I|GA-11
+acc1|Genkai Investment GIFT|F|GA30
+acc1|Groww|C|GA-32
+acc1|Guardian Partners|F|GB-45
+acc1|Hashgraph Ventures India|S|
+acc1|Howden Insurance Brokers India|I|GA-23
+acc1|IC Legal|S|GB-04
+acc1|ICICI Prudential Life Insurance Company|I|GA-31
+acc1|INDmoney Global|C|GA-02
+acc1|IQ EQ India Services|S|GB-08
+acc1|IREDA Global Green Energy Finance|T|GA-37
+acc1|ISTAA Capital Markets|C|GB-35
+acc1|Interpolitan Money|P|GB-18
+acc1|Investec Capital Services (India)|F|
+acc1|Jal Kumud Shipping|L|GA20
+acc1|July Ventures|F|FF-50
+acc1|Kairne Capital|F|GA-14
+acc1|Kaytes Business Consulting|S|
+acc1|LGT Wealth India|F|
+acc1|Life Insurance Corporation of India|I|GA-25
+acc1|Lighthouse Canton Capital (difc) Pte|F|FF-10
+acc1|Manak Meru Investment Advisors|C|FF54
+acc1|Next Bharat Ventures|F|FF-42
+acc1|Nisus Finance International Advisors|F|
+acc1|NorthStar Growth Advisors|S|GB-06
+acc1|Northpoint Investment Management|F|FF01
+acc1|OTP Ventures|F|
+acc1|PBG Smart Accountants|S|
+acc1|Pi Square Bridge Way Advisors|F|9
+acc1|Plutocrat Finserv International|C|FF-25
+acc1|Purplesigma Services|C|GB39
+acc1|QICAP Manager|F|
+acc1|Quantbox Ventures|F|FF36
+acc1|Reliance International Leasing|L|FF-12
+acc1|S R India Juris|S|38
+acc1|SW International Business Advisors|S|GB-32
+acc1|Singapore Reinsurance Corporation|I|FF-13
+acc1|Sky Impact Advisors|F|
+acc1|Skydo Payments|P|GA29
+acc1|Star Health and Allied Insurance Company|I|
+acc1|Star Union Dai-ichi Life Insurance Company|I|FF-22
+acc1|Startupxseed Capital Partners FME|F|
+acc1|Stellaris Investment Management 3|F|
+acc1|TATA AIA Life Insurance Company|I|
+acc1|Tata AIG General Insurance Company|I|GB-38
+acc1|Toro Investment Managers|F|GA-C1
+acc1|Tradewalk|C|GB-20
+acc1|V M Sattvic Advisors|F|
+acc1|VCB Ventures|F|
+acc1|Vardhamanglobal|C|
+acc1|Velocity Aviation|L|
+acc1|Vistajet leasing|L|GB-28
+acc1|Waterfield International|F|
+acc1|Xponentia Capital Partners|F|
+acc1|Zanskar Investment Management|F|
+acc2|3 Dimensional Insurance Brokers India|I|116
+acc2|Aagmanagement Aviation|L|250
+acc2|Ace Shipbrokers|S|140
+acc2|Aikyam Investment Managers|F|129
+acc2|Aionion Global Capital Market Services|C|208
+acc2|Akasa Air Leasing|L|112
+acc2|Alpaca PSP India|P|115
+acc2|Ambit Arcadia Alternatives|F|272
+acc2|Anabatic GIFT|F|253
+acc2|Angel One|C|256
+acc2|Aravali Investment Advisory|C|134
+acc2|Areion Assets Management|F|219
+acc2|Ascendum Fintech|S|160
+acc2|Aspada Investment Managers|F|202
+acc2|Aventa Marine|L|154
+acc2|Axis Max Life Insurance|I|
+acc2|Bainbridge Navigation India|L|GA104
+acc2|Betafront Financial Services|P|109
+acc2|Betafront Securities|C|
+acc2|Bharat FinOps|P|
+acc2|Blueroute Shipping|L|209
+acc2|Cloudcruze Aviation Leasing Services|L|210
+acc2|Cornucopia Consumer Venture Advisory|F|204
+acc2|Dharhohar Wealth Managers|F|222
+acc2|DT Investment Management|F|155
+acc2|Emarat Maritime|L|215
+acc2|Equirus Raghnall Insurance Broking|I|150
+acc2|Eurasia Insurance Company JSC|I|221
+acc2|Expleo Solutions GIFT|T|218
+acc2|Franklin Templeton Asset Management|F|108
+acc2|Ghodawat Aviation|L|247
+acc2|Global Horizons Capital Advisors|C|152
+acc2|Go Digit General Insurance|I|130
+acc2|HDFC Securities|C|135
+acc2|IKIGAI Asset Manager Holdings|F|217
+acc2|Iappsecure Technologies|S|101
+acc2|Jio BlackRock International AMC|F|240
+acc2|Jio Blackrock Broking|C|
+acc2|Lockton India Insurance Broking and Advisory|I|
+acc2|Lok Fund Manager|F|254
+acc2|MRG Aviation|L|120
+acc2|Moon & Triam|S|203
+acc2|Moonassets Managers|F|251
+acc2|Nexent Capital|C|162
+acc2|Ozeevo Shipping|L|122
+acc2|Panbulk Shipping India|L|153
+acc2|RYSA International Wealth Management|F|161
+acc2|Ripley Pinnacle India|L|145
+acc2|Ripley Pioneer India|L|143
+acc2|Saffire Tradewings Global|C|132
+acc2|Sarat Chatterjee and Co VSP|L|123
+acc2|SPM Shipping (India)|L|211
+acc2|Synechron Global Treasury|T|225
+acc2|Tata Motors Insurance Broking and Advisory Services|I|205
+acc2|Transworld Sea-Connect|L|107
+acc2|Tryfacta Global|S|146
+acc2|Union Asset Management Company|F|235
+acc2|Varun Broking|C|142
+acc2|WaterBridge Capital Management|F|
+acc2|Xander|F|136
+acc2|Zincmoney|C|114
+aspire|3one4 Capital FME|F|18
+aspire|Abakkus Asset Manager|F|01
+aspire|Airavat Investment Managers|F|21
+aspire|Algoquant Global Finserv|F|27
+aspire|Capitalmind Financial Services|F|
+aspire|Carewell Flyjet|L|11
+aspire|Crest Finserve|S|4
+aspire|EAAA India Alternatives|F|2
+aspire|Equirus Wealth|F|14
+aspire|FS Ashika Ventures|F|1
+aspire|Gateway Financial Services|C|36
+aspire|Goldmine|M|39
+aspire|ICICI Bank|CM|E-2
+aspire|Jainam Mavens|C|41
+aspire|Jashvik Capital Management|F|4
+aspire|Kotak Investment Advisors|F|17
+aspire|Marcellus Investment Managers|F|4
+aspire|Mansukh Broking|C|
+aspire|Mirae Asset Capital Markets (India)|F|4
+aspire|Northern Arc Investment Managers|F|4
+aspire|OJ Financial Services|C|36
+aspire|Pantomath Global Financial Services|C|22
+aspire|Price Waterhouse & Co.|S|4
+aspire|QX International|S|1
+aspire|Ripley Shipping India|L|01
+aspire|S & Co.|S|
+aspire|S N Karani & Co|S|
+aspire|SV Offshore Fund Advisors|F|26
+aspire|Sageone Investment Managers|F|19
+aspire|Sameeksha Investment Managers|F|12A
+aspire|Stakeboat Capital|F|9
+aspire|UTI Alternatives|F|08
+aspire|Unifi Investment Management|F|22
+aspire|Vortis Advisors Overseas|F|16
+aspire|Wegmans Financial Services|C|37
+aspire|Willis Lease Finance India|L|04
+b11t14|Aadishakti Global|C|B105
+b11t14|Amns Global Treasury Centre|T|C-101
+b11t14|Ares Management India|F|B132
+b11t14|Artha India Ventures|F|
+b11t14|Ascertis GC|F|
+b11t14|Awfficacy Global Services|S|
+b11t14|Baycruise Shipping and Leasing|L|C107
+b11t14|Bee Legacy Management|F|B111
+b11t14|CLINT|T|A-118
+b11t14|Cornerstone Ventures FME|F|A-103
+b11t14|Credlix|T|B-120
+b11t14|Deakin University|U|A-201
+b11t14|Equisights Research|C|C-120
+b11t14|Global Shipping India|L|B-133
+b11t14|Groww Asset Management|F|A-116
+b11t14|HIOP India Manager|F|
+b11t14|Inflexor Capital Advisors|F|C109
+b11t14|Jan De Nul|L|C108
+b11t14|Kedia & Kedia Associates|S|C-114
+b11t14|LICHFL Asset Management Company|F|B125
+b11t14|Madhuvan Securities|C|
+b11t14|Magnifiek Fund Management|F|
+b11t14|Moody's Investors Service Singapore Pte.|C|A-111
+b11t14|OCM India|F|C116
+b11t14|OEL Aviation|L|B-122
+b11t14|Perpetuity HBM|F|C101
+b11t14|Probus Insurance Broker|I|C-112
+b11t14|RMZ Advisory|F|B-109
+b11t14|Revathi Trading|C|A-115
+b11t14|Rupeeseed Global Technologies|S|C-115
+b11t14|SNG & Partners|S|C-1103
+b11t14|Samvardhana Motherson International Leasings|L|B135
+b11t14|Sanlee Financial|F|
+b11t14|Shein Wealth Management|F|B110
+b11t14|Spenny Fintech|C|A-124
+b11t14|State Street Corporate Services Mumbai|G|A-105
+b11t14|TMF Global Services|S|114
+b11t14|Urbis Pinnacle Wealth Management|F|
+b11t14|VSV Securities|C|
+b11t14|ValueQuest Investment Advisors|F|
+b11t14|Whitespacealpha|F|B130
+b11t14|Yali Partners|F|
+b11|ArcelorMittal Treasury Centre India|T|C-105
+b11|Geshipping|L|B-126
+b11|TMF Services India|S|
+b11|Transworld Shipping|L|B121
+bifc|360TF Capital|T|1107
+bifc|AGFR Advisors|F|804
+bifc|AI Fleet Services|L|802
+bifc|Alvest Millennium Aviation Leasing|L|412
+bifc|Axis Bank|BC|1401
+bifc|BFSI Edge Compliance Consultants|S|602
+bifc|BSR & Co.|S|405A
+bifc|Bank of Baroda|CIM|
+bifc|Barclays Bank Plc|B|413
+bifc|Baroda BNP Paribas Asset Management India|F|
+bifc|Befree Global Services|S|302A
+bifc|Bharat Ethane One|L|804
+bifc|Bharat Ethane Two|L|804
+bifc|CTBC Bank Co.|B|1103
+bifc|Canara Bank|BM|807
+bifc|Computer Age Management Services|S|409
+bifc|Deutsche Bank|B|603A
+bifc|Entigrity Services|S|101B
+bifc|Ernst & Young|S|805
+bifc|Finspot Technology Solutions|S|602A
+bifc|Fyers|C|804
+bifc|HDFC Bank|BCI|402
+bifc|HSBC Bank|B|
+bifc|Hongkong and Shanghai Banking Corporation|CIS|202
+bifc|ICICI Bank|BC|408
+bifc|IDFC First Bank|BCI|606
+bifc|IOC Global capital management|T|
+bifc|In-solutions Global|S|102
+bifc|India International Bullion Exchange|E|1302A
+bifc|India International Bullion Holding|T|1302B
+bifc|IndusInd Bank|BC|808
+bifc|J.P.Morgan Securities PLC|B|407
+bifc|JP Morgan Bank|B|605
+bifc|KPMG Assurance and consulting Services|S|406
+bifc|Khandhar Mehta & Shah|S|1110
+bifc|Link Legal|S|1105
+bifc|M M Nissim & Co|S|1106
+bifc|MOL Shipping|L|
+bifc|MUFG Bank|B|604
+bifc|Mizuho Bank|B|806
+bifc|Morgan Stanley Fund Advisor|F|
+bifc|NSE Clearing Corporation|E|1202
+bifc|NSE IX Global Access|C|1303
+bifc|NSE International Exchange (NSE IX)|E|1201
+bifc|National Investment and Infrastructure Fund|F|804
+bifc|Nippon Life India Asset Management|F|
+bifc|Punjab National Bank|C|601
+bifc|RNM Capital FME|F|
+bifc|Raval & Trivedi Associates|S|1114
+bifc|SGX India Connect|C|
+bifc|Smart Accountants Services One|S|1113
+bifc|Standard Chartered Bank|BC|301A
+bifc|Sumitomo Mitsui Banking Corporation|B|
+bifc|Teak Jasmine C Trustee 2023|S|201A
+bifc|Unison Insurance Broking Services|I|401
+bifc|ViewTrade Global Technologies|S|301B
+bifc|ViewTrade International|C|301B
+flexone|APT Global|S|04
+flexone|Abu Dhabi National Insurance Company PJSC|I|03
+flexone|Akino Capital India|F|1004
+flexone|Allvest Investments|F|03
+flexone|Amefird Treasury|T|03
+flexone|Arch Reinsurance Europe Underwriting dac|I|03
+flexone|Artha Bharat Investment Managers|CF|505
+flexone|BDO India Solutions|S|
+flexone|CLSA India|C|606
+flexone|CareEdge Global|C|501
+flexone|ClearVue Global|S|04
+flexone|EREBOR Global|C|04
+flexone|Echo Reinsurance|I|04
+flexone|Elefint|S|03
+flexone|Everest Reinsurance Company|I|03
+flexone|Faering Capital Investment Managers|F|04
+flexone|First Abu Dhabi Bank PJSC|B|801
+flexone|Globeop Financial Services (India)|S|03
+flexone|Glomo Payments|SP|
+flexone|HCL Technologies|S|03
+flexone|HDFC AMC International|F|902
+flexone|HDFC Bank|M|906
+flexone|HDFC Capital Advisors|F|904
+flexone|HDFC Securities|C|903
+flexone|InBrok|C|04
+flexone|Interactive Brokers|C|04
+flexone|International General Insurance Company (UK)|I|04
+flexone|Ivik Securities|C|
+flexone|JLL Finance Services|T|04
+flexone|KFIN Global Technologies|S|03
+flexone|Korean Reinsurance Company|I|03
+flexone|Kroll Consulting|S|03
+flexone|Benifact|S|03
+flexone|MS First Capital Insurance|I|
+flexone|Maersk Bharat|L|03
+flexone|Neo India Absolute Return Fund|F|03
+flexone|Niyam Group Services underwriting on behalf of Niyam Syndicate 2047|I|04
+flexone|PG Sangam|F|03
+flexone|PKM Advisory Services|S|03
+flexone|Partner Reinsurance Asia Pte|I|03
+flexone|Purplesigma Services|C|04
+flexone|Razorpay|P|04
+flexone|ReNew Treasury|T|03
+flexone|S&P Global Ratings Singapore Pte.|C|04
+flexone|STA Global|S|
+flexone|Santam|I|
+flexone|Shardul Amarchand Mangaldas & Co|S|805
+flexone|Society of Lloyd's|I|04
+flexone|Taipei Fubon Commercial Bank Co.|B|
+flexone|Terazo Fintech|F|03
+flexone|Totl Blue Global Capability Center|S|3
+flexone|Trading Technologies|S|502
+flexone|Twenty Six Miles Alpha Managers|F|03
+flexone|Twentythree 80 Capital Advisors International|F|s03
+flexone|Zydus Global Treasury Centre|T|1806
+ghouse|India Exim finserve|T|F12
+ghouse|Sci Bharat|L|
+ghouse|StoneX Commodities FZCO|M|F-6
+ghouse|Vman Aviation Services|L|43
+gift1|Bank of Baroda|B|
+ifscahq|Central Bank of India|B|
+ifscahq|NAFINCO International|T|9S
+ifscahq|Punjab National Bank|BM|4S
+ifscahq|SPEC Finance|T|
+ifscahq|Yuga Legacy Partners|F|3N
+platform|ASK Wealth Advisors|F|26t
+platform|ATSOL Global|T|10
+platform|Aerowave Aviation|L|80
+platform|Akshayam Corporate Advisors|S|56
+platform|AltInvest Capital Advisors|F|27
+platform|Arci Capital|C|17
+platform|Bandhan AMC|F|86
+platform|BeyondSeed|F|60
+platform|CCIL|P|30
+platform|Consulven|S|51
+platform|Crescero Capital|F|42
+platform|DPA Smartcloud|S|43
+platform|Delhi Ship Trade|S|11
+platform|Dhwaja Global Financial Services|C|5
+platform|Divine Governance Professionals|S|77
+platform|EarthRe Insurance|I|47
+platform|Farro Ventures|F|19
+platform|Finnovative Global Broking|C|24
+platform|Finwave Capital Advisors|F|03
+platform|First Bridge Investment Managers|F|16
+platform|Fly 91 Aircraft Leasing|L|74
+platform|Fynsera Fiduciary|S|85
+platform|Greenstone Fund Manager|F|83
+platform|IIFCL Project|S|4
+platform|IPV International Ventures|F|49
+platform|ITA India|S|07
+platform|Imperial Chartering|L|55
+platform|Integrated Global Investments|C|75
+platform|Integrated Insurance Broking Services|I|15
+platform|Intellect Design Arena|S|101
+platform|J. B. Boda Insurance Surveyors & Loss Assessors|I|72
+platform|Khaitan & Co|S|77
+platform|Ladderup Fund Management|F|48
+platform|Marathon Edge Partners|F|70
+platform|Mintifi Global Finance|T|82
+platform|Mirae Asset Capital Markets|C|36
+platform|Multi-Act Equity Consultancy|F|87
+platform|NAVG Fund Administration|S|68
+platform|NJ Asset Management|F|73r
+platform|NJ Global Financial Services|C|84
+platform|Plutus Wealth Management Ventures|F|22
+platform|Quantodyssey Labs|S|86
+platform|Quantstreet Global|C|54
+platform|Rishabh Techfin|S|29
+platform|SentinalSec|C|22
+platform|Skypulse Solutions|L|80
+platform|Snapwork Technologies|S|67
+platform|SucSEED Indovation Ventures|F|12t
+platform|TG Investment Managers|F|52
+platform|Taalgo Financial Services|F|53
+platform|Tamarind Capital Investments India|F|50
+platform|Tamarind Capital|F|50
+platform|Wealth Forge Capital Management|F|64
+platform|Yukti Impact Finance|S|62
+pragya1|ASK Investment Managers|F|418
+pragya1|ASK Property Investment Advisors|F|406
+pragya1|Anicut Capital|F|419
+pragya1|Ascent Fund Services (India)|S|424
+pragya1|Aurtus Consulting|S|419
+pragya1|BA Continuum India|G|
+pragya1|Beacon Asset Services|S|GB36
+pragya1|Blacksoil Asset Management|F|419
+pragya1|Brink's India|M|4
+pragya1|CDSL Ventures|C|417
+pragya1|Consortia Legal GIFT|S|
+pragya1|Contrails Aviation|L|419
+pragya1|DSP Fund Managers|F|417
+pragya1|East India|CM|419
+pragya1|Fireside Investment Advisory|F|
+pragya1|IC RegFin Legal Partners|S|409
+pragya1|Invesco Asset Management (India)|F|403
+pragya1|Ironclad Latius Global Investments|C|424
+pragya1|Kotak Mahindra Asset Management Company|F|412
+pragya1|Kredx Ventures|T|424
+pragya1|LR India Investment Managers|F|424
+pragya1|Malca-Amit JK Logistics|M|GF-06
+pragya1|Millingtonia Capital Advisors|F|404
+pragya1|Monarch Networth Capital|F|401
+pragya1|Neo Alternative Asset Managers|F|419
+pragya1|Nishith Desai & Associates|S|
+pragya1|Queen's University Belfast|U|
+pragya1|RXIL Global|T|419
+pragya1|Sequel Logistics|M|GF1
+pragya1|Singularity AMC|F|424
+pragya1|Sun Pharma Global Treasury Centre|T|419
+pragya1|Swift India Corporate Services|S|
+pragya1|TSS Consultancy|S|
+pragya1|Venture Catalysts|F|419
+pragya1|We Founder Circle Angel Accelerator|F|402
+pragya2|AZB & Partners|S|309
+pragya2|Arya One Global|F|512
+pragya2|Atlasfive|S|1102
+pragya2|Australia and New Zealand Banking Group|B|304
+pragya2|Credit Agricole Corporate & Investment Bank|B|212
+pragya2|Cyril Amarchand Mangaldas - OFC|S|501
+pragya2|DP World Marine Assets|L|1101A
+pragya2|Dhruva Advisor|S|
+pragya2|Edelweiss Asset Management|F|503
+pragya2|Hexaware Technologies|S|
+pragya2|ICICI Prudential Asset Management Company|F|203
+pragya2|IND Money Global|C|507
+pragya2|INDmoney Payments|P|506
+pragya2|Infosys|S|
+pragya2|InterGlobe Aviation Financial Services|L|306
+pragya2|Mashreqbank PSC|B|204
+pragya2|Mirae Asset Investment Managers (India)|F|403
+pragya2|NX Financial Managment Services|F|303
+pragya2|Natixis|B|409
+pragya2|OVL Overseas|T|406
+pragya2|Ppfas Alternate Asset Managers|F|412
+pragya2|PFC Infra Finance|T|
+pragya2|Qatar National Bank (q.p.s.c.)|B|201
+pragya2|Sbi-Sg Global Securities Services|CS|311
+pragya2|Societe Generale|B|412
+pragya2|Trilegal|S|312
+pragya2|University of Wollongong|U|
+pragya2|Wipro|S|
+shilp|360 ONE Global Asset Management|F|
+shilp|360 One Distribution Services|C|SI-M-1068
+shilp|AJ Stock Australia|F|SIG009
+shilp|ARBXION Fund Management|F|
+shilp|Abrao Lines|L|SIM1101
+shilp|Advantedged Investment Advisors|F|SI-C-010
+shilp|Aekum International Ventures|C|
+shilp|African Reinsurance Corporation|I|SI-M-1008
+shilp|Ageas Federal Life Insurance Company|I|SI-G-005
+shilp|Anand Rathi FME|F|SIM1092
+shilp|Arham Global Trade|C|
+shilp|Arron Insurance Brokers|I|
+shilp|Assicurazioni Generali S.p.A|I|
+shilp|Avegapro Fund Services|S|
+shilp|Avlok Consultants|S|SI-M-1070
+shilp|Axiomsync Advisors|S|
+shilp|Azilen Technology|S|
+shilp|BSC Global Advisors|S|
+shilp|Bajaj Asset Management|F|SI-M-1102
+shilp|Bajaj Life Insurance|I|SI-M-1100
+shilp|Bank of Maharashtra|BM|SI-M-023
+shilp|Belair Leasing|L|
+shilp|Beluga International|L|
+shilp|Berkley Insurance Company|I|
+shilp|Blue Horizon Shipping|L|SI-G-001
+shilp|Boharr Global|S|
+shilp|Botalpha Global|C|
+shilp|Breithorn Consulting|S|
+shilp|Bryzia Global Finsol|C|SI-M-1076
+shilp|CGE Treasury|T|SI-M-1053
+shilp|CMA CGM Shipping Assets India|L|SI-M-041
+shilp|Cactus Partners Advisors|F|
+shilp|Chanakya Capital Services|F|
+shilp|ClubMillionaire Financial Services|F|
+shilp|Comtel Techfin|S|
+shilp|Concentrix Holdings and Treasury Center|T|SI-M-1060
+shilp|Decfin Fintech Services|P|
+shilp|Doha Insurance Group (q.p.s.c)|I|
+shilp|Elevation Aviation|L|SI-M-1014
+shilp|Equitree Capital Assets Managers|F|
+shilp|Evosky Health Holding|T|SI-M-1052
+shilp|FIAB India|S|S1
+shilp|Finnew Global Solutions|P|
+shilp|FundGuard Services|C|
+shilp|Gail Global|T|
+shilp|Geokno Skyworks|L|
+shilp|George Rebello Legal|S|
+shilp|InCred Alternative Investments|F|SI-M-021
+shilp|InCred Money|C|
+shilp|India Factoring|T|SI-M-1011
+shilp|India Quotient Advisers|F|SI-G-010
+shilp|Indian Overseas Bank|B|
+shilp|Indus Towers Global Ventures|T|SIM1040
+shilp|Invasset|F|
+shilp|Irage Investment Management|F|
+shilp|KDN Global|C|
+shilp|Kotak Marine Konnect|L|
+shilp|Kuwait Reinsurance Company|I|
+shilp|Kyra Ventures Advisors|F|SI-M-1091
+shilp|Lux Acturies & Analytics|S|
+shilp|MM & Co.|S|
+shilp|Maatra Ventures|F|
+shilp|Mackinon O&G Services|L|
+shilp|Mapfre Re, Compania De Reaseguros, S.A|I|SI-M-060
+shilp|Mathesis Investment Advisors|F|SI-G-026
+shilp|Mettle Capital|F|SIM1085
+shilp|Midas Global Marine|S|
+shilp|NAFA Fund Managers|F|
+shilp|Nord8 Capital Advisors|C|SI-M-1022
+shilp|Nozomi AMC India|F|
+shilp|Oaks Asset Management|F|
+shilp|Oceanic Ventures Marine|L|SIM1030
+shilp|Opulence International Wealth Management|C|
+shilp|Panvira Investment Management|F|
+shilp|Paragon Advisor Partners|F|
+shilp|Peak Reinsurance Company|I|SI-M-045
+shilp|Policybazaar Insurance Brokers|I|
+shilp|Poornam Asset Management|F|SIM1033
+shilp|Pranesh Eservices|S|
+shilp|Prestorx Technologies|F|SI-G-020
+shilp|Progressive Aviation Ventures|L|
+shilp|Prosperity Bulkers India|L|SI-M-1080
+shilp|Punjab and Sind bank|B|SI-M-1009
+shilp|QRG|T|SI-M-1048
+shilp|Qatar Islamic Insurance Group (q.p.s.c.)|I|SI-M-1034
+shilp|RFK Shipping|L|
+shilp|Renaissance Investment Managers GIFT|F|
+shilp|Rostrum Grand|C|
+shilp|SAMCO Securities|C|SI-M-1028
+shilp|SAT Global|C|
+shilp|SPEC Finance|C|SI-M28
+shilp|Saudi Reinsurance Company|I|
+shilp|Searete India|L|SI-M-038
+shilp|Shreeji Global|L|SI-M-1001
+shilp|Siara Consultancy Services|S|S1
+shilp|Soic Global|F|
+shilp|Starr International Insurance (Singapore) Pte.|I|
+shilp|StepTrade Share Services|F|SI-G-021
+shilp|Sundaram Asset Management Company|F|SI-M-025
+shilp|Surfin Meta Bharat|S|
+shilp|TC Bharat|L|SI-M-1013
+shilp|Transition Global Asset Manager|F|SIM1038
+shilp|UCO Bank|B|SI-G-013
+shilp|Upstox Securities|C|SI-M-1021
+shilp|Valor Drilling & Services|L|
+shilp|Valura India|C|
+shilp|Vested Global|C|SIGA016
+shilp|Vested Payments|P|SIA015
+shilp|Wealth Company Asset Management|F|
+shilp|Welspun Global|T|SI-M-1077
+shilp|Xflow Global Payments|P|
+shilp|YES Securities India|F|SI-M-1032
+shilp|Yoki Financial Services|C|
+sig|360 ONE Portfolio Managers|F|1129B
+sig|3PIM International|F|1116
+sig|Alpha Alternatives FUND Advisors|F|643
+sig|Aadidaivam International|S|
+sig|Abans Financial Services|F|1108
+sig|Abans Global Broking|CM|1109
+sig|Abans Global|G|1109A
+sig|Ace Insurance Brokers|I|401
+sig|Achintya|C|625
+sig|Acumen Aviation Leasing|LS|214
+sig|Aditya Birla Sun Life AMC International|F|
+sig|Adroit Financial Services|C|502
+sig|Afro-Asian Insurance & Reinsurance Brokers (India)|I|511
+sig|Agneet Sky Aviation|L|
+sig|Aivot Growth Advisory|F|1638
+sig|Alchemy Investment Management|F|1120A
+sig|AlphaGrep Investment Management|F|
+sig|Alphabet Services|C|1627
+sig|Altus Fund Management|F|403A
+sig|Amicorp Trustee (India)|S|1630
+sig|Amrapali Industries Global|CM|
+sig|Anand Rathi International Ventures|CIM|634
+sig|Aon Risk Insurance Brokers India|I|1101
+sig|Apex Fincore|S|1302
+sig|Appreciate Broking|C|1632
+sig|Appreciate Payments|P|528
+sig|Arihant Capital|C|424
+sig|Arnya Realestates Fund Advisors|F|645
+sig|Arya Fin-Trade|CM|335
+sig|Ashika Stock Broking|C|421
+sig|Ashoka Whiteoak Capital Management (gift)|F|606
+sig|Ashoka91 International|F|211
+sig|Astraeus Services|L|302
+sig|Augmont|M|328
+sig|Axis Asset Management Company|F|1608
+sig|Axis Bank|CM|403
+sig|Axis Trustee Services|CS|
+sig|BNP Paribas|B|
+sig|Bank of India|BM|1501
+sig|Basiz Fund Services|S|416
+sig|Beacon Insurance Brokers|I|607
+sig|Beacon Trusteeship|CS|
+sig|Bharat Re-Insurance Brokers|I|216
+sig|Bloomfield International Securities|C|205
+sig|Blume Venture Investment Managers|F|658
+sig|Bonanza Portfolio|C|242
+sig|CNK Khandwala & Associates|S|
+sig|CRJ Aviation Leasing|L|
+sig|CX Capital Advisors|F|1118B
+sig|CX Capital Partners|F|1118B
+sig|Catalyst Trusteeship|CS|
+sig|Chanakya Capital Partners|F|
+sig|Citi Bank|B|507
+sig|Cloudoffis Technologies|S|1503
+sig|DBS Bank|B|802
+sig|DeltaZen47 Investments Management|F|1112
+sig|Dhaval Vussonji & Partners|S|417
+sig|Dolat Capital|C|238
+sig|Dovetail Investment Management India|F|1633
+sig|Dynamic Equities|C|218
+sig|ECGC|I|304
+sig|Economic Laws Practice|S|605
+sig|Edme Insurance Brokers|I|527
+sig|Emkayglobal Financial Services|CM|517
+sig|Enefu Advisors|S|
+sig|Estee|C|327
+sig|Evermore Global|CF|702A
+sig|Federal Bank|BCIM|703
+sig|Findoc Investmart|C|303
+sig|Findoc Investment|M|303
+sig|Finguru Services|S|231
+sig|Finolutions|S|1618
+sig|First Policy Insurance Brokers|I|655
+sig|Five Rivers Portfolio Managers|F|
+sig|General Insurance Corporation of India|I|704
+sig|Genzaks Asset Management|F|
+sig|Geojit|CI|
+sig|Girik Advisors|F|1616
+sig|Globe Capital|CM|223
+sig|Gogia Capital|C|423
+sig|Goldmine|C|321
+sig|HDFC International Life and Re Company|I|213
+sig|Hetfy Accounting Outsourcing Solutions|S|
+sig|ICICI Lombard General Insurance Company|I|630
+sig|IDBI Bank|B|1402
+sig|IDBI Trusteeship Services|CS|244
+sig|ITI Asset Management|F|
+sig|Ibisp|CF|512
+sig|In.Corp Corporate Services|S|
+sig|India INX Global Access|C|103
+sig|India International Clearing Corporation|E|102
+sig|India International Depository|E|310
+sig|India International Exchange|E|101
+sig|IndiaFirst Life Insurance Company|I|1126
+sig|Indian Bank|BM|706
+sig|Indira Securities|C|430
+sig|Indo Thai Globe Fin|C|326
+sig|Interlink Insurance & Reinsurance Broking|I|316
+sig|Invascent ILSF Manager|F|1505
+sig|Investcorp Investment Managers India|F|410
+sig|J. B. Boda Insurance & Reinsurance Brokers|I|909
+sig|JA Square Energy Ventures|S|
+sig|Jaypee Capital Services|C|403B
+sig|Jetsetfleet Management Services|L|418
+sig|Junomoneta International|C|1404
+sig|K2J Global|C|413
+sig|Karma Capital Managers|F|
+sig|KFin Technologies|S|414
+sig|Kotak Alternate Asset Managers|F|
+sig|Kotak Mahindra Bank (Ibu)|BC|
+sig|Kotak Securities|C|1001
+sig|LKP|C|1107
+sig|Leela Global Holdings|L|336
+sig|Loonycorn Quant Investments|C|809
+sig|Lotis|L|302
+sig|MAAM Advisor Ofshore|S|406
+sig|Marcellus Investment Managers|F|
+sig|MO Alternative|F|333
+sig|Mansukh Broking|C|
+sig|Marsh India Insurance Brokers|I|409
+sig|Mero Asset Management|F|
+sig|Mitcon Credentia Trusteeship Services|S|
+sig|ModAir Aviation|L|1631
+sig|Moneysukh Advisors|F|644
+sig|Motilal Oswal Asset Management|F|333
+sig|Motilal Oswal Finsec|CIM|312
+sig|Mplier Venture Partners|F|1626
+sig|Mriya Leasing Services|L|1113
+sig|Multiples Asset Management|F|406A
+sig|Mynd|T|1131
+sig|Neomile Asset Managers|F|532
+sig|Nexpective Global Advisors|S|220
+sig|Nish Capital Investment Advisor|F|902C
+sig|Novo Insurance Broking Services|I|1640
+sig|Nutana Aviation|L|204
+sig|Nuvama Asset Management|F|1110
+sig|Nuvama Capital Services|C|907
+sig|Nyasa Capital Advisors|S|
+sig|Ohm Dovetail Global Services|S|
+sig|Open Futures And Commodities|C|652
+sig|Ops Fund Services|S|501
+sig|Ops Global Capital Advisors|FS|
+sig|Orbis Financial Services|T|229
+sig|Orbis Trusteeship Services|S|
+sig|Pace Financial|C|429
+sig|Phi Capital Solutions|F|
+sig|Phillip Ventures|CF|521
+sig|Pioneer Insurance & Reinsurance Brokers|I|415
+sig|Plustrade Holding|C|526
+sig|Propel Shipping|L|337
+sig|Prudent Insurance Brokers|I|1124
+sig|Quadeye|C|1502
+sig|RAISE|C|1114
+sig|RARU Capital|C|1121
+sig|RBL Bank|BC|705
+sig|RRBP Global Advisors|S|1621
+sig|RRPF Engine Leasing (India)|L|
+sig|Rscpl ship lease|L|
+sig|Raghunandan Capital|C|236
+sig|Richie Sancheti Associates|S|
+sig|Rising Omega Advisors|F|
+sig|Rising Omega|F|
+sig|Risk Care Insurance Broking Services|I|519
+sig|RSL|C|325
+sig|SBI Funds International|F|208
+sig|SBI Funds Management|F|208
+sig|SDKD & Associates|S|320
+sig|SMC Global Securities|F|202
+sig|Saigal Seatrade Services|L|1635
+sig|Saigal Seatrade|S|
+sig|Sandhill Aviation|L|
+sig|Sapient Wealth|F|1613
+sig|Savvy Business Solutions|S|
+sig|SBI (Gao)|B|
+sig|Share India Securities|C|422
+sig|Sihl Global Investments|C|
+sig|Silver Stream Equities|C|234
+sig|SMC Global|CM|222
+sig|Star Finvest|C|332
+sig|State Bank Of India|BCM|1401
+sig|Stock Holding Corporation Of India|CM|308
+sig|Stockholding Securities|CIM|
+sig|Sunrise Gilts|C|
+sig|Swetark Global Wealth|F|1624
+sig|T-Cap Financial Services|CF|618
+sig|Tata Asset Management|F|1614
+sig|Terra Cost Controls|S|317
+sig|The Hongkong and Shanghai Banking Corporation (ibu)|C|504
+sig|The Investment Trust of India|F|1117
+sig|The New India Assurance Company|I|338
+sig|Thinktank|CF|651
+sig|Tipsons Capital|C|1601
+sig|Tradeair|CF|402
+sig|Transhermes Aero|L|1617
+sig|True Beacon Investment Advisors|F|
+sig|True North GIFT (Sponsor)|F|1623B
+sig|Udanvat Leasing|L|302
+sig|Vayana|T|
+sig|Vels Aviation Services|L|
+sig|Vistra ITCL (India)|CS|
+sig|Vman Aviation Services|S|1607
+sig|Volark Leasing|L|524
+sig|VRTS|C|528
+sig|Xperitus Insurance Brokers|I|427
+sig|Yes Bank|B|
+sig|Zerodha|C|331
+xchange|Marwadi Chandarana|F|1201`;
+const DIRF=DIRRAW.trim().split('\n').map(l=>{const [b,n,s,u]=l.split('|');return {b,n,s,u}});
+const dirOf=k=>DIRF.filter(r=>r.b===k).map(r=>[r.n,r.u?(/^(SI|S1|GA|GB|FF|CB|GF|SIG|SIA)/i.test(r.u)?'Office '+r.u:'Unit '+r.u):'','dir',r.s]);
 const BLD=[
-{id:"bifc",n:"Brigade International Financial Centre",sh:"BIFC",at:"14-A",fl:14,z:"SEZ",adr:"Building No. 14A, Block 14, Zone 1, GIFT SEZ",src:["bifcA","iibxA"],off:[1.6,-3.4],y:[["ex","NSE IX"],["gold","IIBX"]],
- t:[["NSE International Exchange (NSE IX)","Floors 12–13","nsear"],["India International Bullion Exchange (IIBX)","13th floor","iibxA"],["SMBC, GIFT City branch","Unit 201B","bifcA"],["Grant Thornton","Unit 603B","gt"]],
- f:[["2 basements, ground and 14 floors; Brigade Group's first project in Gujarat",["brig"]],["IFSC exchanges traded $322.7B in Jul–Sep 2026, almost all of it index futures",["bul"]],["GIFT Nifty set a monthly turnover record of $130.40B in Nov 2026",["nifty"]],["26 bullion intermediaries and 3 vault managers registered, Sep 2026",["bul"]]]},
-{id:"sig",n:"The Signature",sh:"SIGNATURE",at:"13-B",fl:16,z:"SEZ",adr:"Building No. 13B, Road 1C, Zone 1, GIFT SEZ",src:["inx"],off:[-3.4,-3.2],y:[["ex","India INX"],["bank","Brokers"]],
- t:[["India International Exchange (India INX)","Unit 101","inx"],["India INX Global Access IFSC","Unit 103","zauba"],["Globe Capital IFSC","Unit 223","iibxDir"],["Findoc Investmart (IFSC)","Unit 303","iibxDir"],["Motilal Oswal Finsec IFSC","Unit 312","iibxDir"],["Goldmine IFSC","Unit 321","iibxDir"],["Axis Trustee Services","Unit 513","capl"],["Anand Rathi International Ventures (IFSC)","Unit 634","iibxDir"],["Abans Global Broking (IFSC)","Unit 420","abans"]],
- f:[["Built by Hiranandani, which bills it as India's first IFSC-designated tower; 16 storeys, handed over in 2017",["hira"]],["105 broker-dealers were registered in GIFT IFSC by Sep 2026",["bul"]]]},
-{id:"pragya",n:"Pragya Tower",sh:"PRAGYA · IFSCA",at:"15",z:"SEZ",adr:"Pragya Tower, Block 15, Zone 1, Road 1C, GIFT SEZ",src:["ifscaP"],off:[4.6,-2.6],y:[["pal","Regulator"]],
- t:[["International Financial Services Centres Authority (IFSCA)","Floors 2–3","ifscaP"],["Akssai IFSC (Pragya Accelerator, Block 15)","Unit GB-11","uac59"],["NX Financial Management Services IFSC (Pragya Accelerator)","Unit GB-14","uac13"]],
- f:[["IFSCA, set up in 2020, had issued 1,350 final registrations plus 86 in-principle approvals by Sep 2026",["ifsca","bul"]]]},
-{id:"pragya2",n:"Pragya II",sh:"PRAGYA II · UOW",at:"15-C",z:"SEZ",adr:"Pragya 2 Building, Block 15 (15-C1), Road 1C, GIFT SEZ",src:["ifscaU","uowF"],off:[5.4,.8],y:[["uni","Campus"]],
- t:[["University of Wollongong India","Level 6","ifscaU"]],
- f:[["UOW took two floors, about 50,000 sq ft, in this building",["deshUow"]],["Degrees in business, computing and financial technology",["uowF"]],["3 international branch campuses were registered with IFSCA by Sep 2026",["bul"]]]},
-{id:"acc2",n:"Pragya Accelerator II",sh:"ACCELERATOR II",at:"15-B",z:"SEZ",adr:"Building 15B, Block 15, Road 1C, Zone 1, GIFT SEZ",src:["uac13"],off:[3.6,3.6],y:[["soc","Start-ups"]],
- t:[["AltFirst Management Securities (AMSPL), 4 seats","Unit 106","uac13"]],
- f:[["Plug-and-play seats that new IFSC units rent while they set up",["uac13"]]]},
-{id:"nila",n:"Nila Spaces (DevX), Plots T1 & T4",sh:"BLOCK 11 · DEAKIN",at:"11",z:"SEZ",adr:"Plot T1 & T4, Block 11, Road 1A, Zone 1, SEZ processing area",src:["blk11"],off:[-5.2,2.2],y:[["uni","Campus"],["soc","Incubator"]],
- t:[["Deakin University GIFT City","Unit A-201","ifscaU"],["Magnifiek Fund Management, manager of the CapitaLand India IFSC Fund","Unit B-127","capl"],["Drupe Finance IFSC (The Platform, plot 11T2)","Unit 76","uac43"],["Shilp Incubation Centre (plots 11T3 & 11T5)","Incubator","uac39"]],
+{id:"bifc",n:"Brigade International Financial Centre",sh:"BIFC",at:"14-A",fl:14,z:"SEZ",adr:"Building No. 14A, Block 14, Zone 1, GIFT SEZ",src:["bifcA","dir"],off:[2.2,-3.6],dk:"bifc",
+ f:[["2 basements, ground and 14 floors; Brigade Group's first project in Gujarat",["brig"]],["Home of NSE IX (Unit 1201), its clearing corporation (Unit 1202) and the India International Bullion Exchange (Unit 1302A)",["dir"]],["IFSC exchanges traded $322.7B in Jul–Sep 2026, almost all of it index futures",["bul"]],["GIFT Nifty set a monthly turnover record of $130.40B in Nov 2026",["nifty"]]]},
+{id:"sig",n:"The Signature",sh:"SIGNATURE",at:"13-B",fl:16,z:"SEZ",adr:"Building No. 13B, Road 1C, Zone 1, GIFT SEZ",src:["inx","dir"],off:[-1.2,-4.6],dk:"sig",
+ f:[["Built by Hiranandani, which bills it as India's first IFSC-designated tower; 16 storeys, handed over in 2017",["hira"]],["The busiest address in IFSCA's directory: India INX (Unit 101), its clearing corporation and depository, and more brokers than any other building",["dir"]],["105 broker-dealers were registered in GIFT IFSC by Sep 2026",["bul"]]]},
+{id:"ifscahq",n:"IFSCA HQ (IFSCA Tower)",sh:"IFSCA HQ",at:"12",ap:[521,577],apx:1,z:"SEZ",adr:"IFSCA HQ, Block 12-B, Zone 1, Road 1A, GIFT SEZ",src:["ifscaC"],off:[-1.6,3.6],dk:"ifscahq",pre:[["International Financial Services Centres Authority (IFSCA), the regulator","Block 12-B","ifscaC","S"]],
+ f:[["The regulator's own headquarters; the Prime Minister laid its foundation stone on 29 July 2022",["pibHQ"]],["IFSCA, set up in 2020, had issued 1,350 final registrations plus 86 in-principle approvals by Sep 2026",["ifsca","bul"]]]},
+{id:"gh",n:"GIFT House",sh:"GIFT HOUSE",at:"12-A",z:"SEZ",adr:"GIFT House, Block 12, Road 1-D, Zone 1, GIFT SEZ",src:["brochure","dir"],off:[1.2,-6.2],dk:"ghouse",
+ f:[["Labelled 'GIFT House' on the official master plan",["brochure"]]]},
+{id:"aspire",n:"GIFT Aspire 3 (ZFC Annexe)",sh:"ASPIRE 3",at:"12",ap:[497,566],apx:1,z:"SEZ",adr:"Wing C, GIFT Aspire 3, Zonal Facility Centre Annexe, Block 12, Road 1-D, GIFT SEZ",src:["dir"],off:[-4.4,-4.4],dk:"aspire",
+ f:[["Desk-sized offices: many fund managers here list a desk number, not a unit",["dir"]]]},
+{id:"pragya",n:"Pragya Tower",sh:"PRAGYA TOWER",at:"15",ap:[724,603],apx:1,z:"SEZ",adr:"Pragya Tower, Building 15A, Block 15, Zone 1, Road 1C, GIFT SEZ",src:["dir"],off:[5.4,-3.6],dk:"pragya1",
+ f:[["IFSCA's earlier home (floors 2–3); the regulator now gives its address as IFSCA HQ, Block 12-B",["ifscaP","ifscaC"]],["Fourth-floor cabins (Units 417–424) house many small fund managers and treasury centres",["dir"]]]},
+{id:"acc1",n:"Pragya Accelerator",sh:"ACCELERATOR",at:"15",ap:[713,622],apx:1,z:"SEZ",adr:"Pragya Accelerator, Block 15, Zone 1, GIFT SEZ",src:["dir"],off:[1.4,4.4],dk:"acc1",
+ f:[["Plug-and-play seats (GA, GB, FF numbers) that new IFSC units rent while they set up",["dir"]]]},
+{id:"acc2",n:"Pragya Accelerator II",sh:"ACCELERATOR II",at:"15-B",z:"SEZ",adr:"Building 15B, Block 15, Road 1C, Zone 1, GIFT SEZ",src:["dir"],off:[4.6,-6.4],dk:"acc2",
+ f:[["A second plug-and-play building: ship and aircraft lessors sit next to fund managers and brokers",["dir"]]]},
+{id:"pragya2",n:"Pragya II",sh:"PRAGYA II · UOW",at:"15-C",z:"SEZ",adr:"Pragya 2 Building, Block 15 (15-C1), Road 1C, GIFT SEZ",src:["ifscaU","dir"],off:[7.6,.2],dk:"pragya2",
+ f:[["UOW took two floors, about 50,000 sq ft, in this building",["deshUow"]],["Foreign banks here include ANZ, Crédit Agricole, Mashreq, Natixis, Qatar National Bank and Société Générale",["dir"]],["3 international branch campuses were registered with IFSCA by Sep 2026",["bul"]]]},
+{id:"flexone",n:"FlexOne, Building 15C2",sh:"FLEXONE",at:"15-C",ap:[744,611],apx:1,z:"SEZ",adr:"Building footprint 15C2, Road 1C, Zone 1, GIFT SEZ",src:["dir"],off:[6.2,3.6],dk:"flexone",
+ f:[["Lloyd's, Korean Re, Everest Re and other global reinsurers list cabins here",["dir"]]]},
+{id:"nila",n:"Nila Spaces, Plots T1 & T4",sh:"NILA · DEAKIN",at:"11",ap:[491,598],apx:1,z:"SEZ",adr:"Plot T1 & T4, Block 11, Road 1A, Zone 1, SEZ processing area",src:["blk11","dir"],off:[-7.2,.4],dk:"b11t14",
  f:[["Deakin was the first foreign university registered by IFSCA (FUI2024IBC0001, 9 January 2024) and opened to students in July 2024",["ifscaU","the"]]]},
-{id:"gh",n:"GIFT House",sh:"GIFT HOUSE",at:"12-A",z:"SEZ",adr:"Building 12-A, as labelled on the master plan",src:["brochure"],off:[-2.4,-5.4],y:[["pal","GIFTCL"]],
- t:[],
- f:[["GIFT Aspire 3, a separate Block 12 building, hosts IFSC unit offices (e.g. Unit 22, Office E-6)",["uac40"]],["Labelled 'GIFT House' on the official master plan",["brochure"]]]}];
+{id:"platform",n:"The Platform, Plot 11T2",sh:"THE PLATFORM",at:"11",ap:[478,612],apx:1,z:"SEZ",adr:"The Platform, Plot 11T2, Block 11, processing area, GIFT SEZ",src:["dir"],off:[-6.4,4.2],dk:"platform",
+ f:[["Small units numbered up to 101; fund managers and service firms lead",["dir"]]]},
+{id:"shilp",n:"Shilp Incubation Centre, Plots 11T3 & 11T5",sh:"SHILP",at:"11",ap:[505,616],apx:1,z:"SEZ",adr:"Shilp Incubation Centre, Plots 11T3 & 11T5, Block 11, GIFT SEZ",src:["dir"],off:[-1.6,6.6],dk:"shilp",
+ f:[["The second-busiest address: ship and aircraft leasing companies, reinsurers and public-sector banks",["dir"]]]},
+{id:"xchange",n:"X Change Plaza, Building 53E",sh:"X CHANGE PLAZA",at:"53",apx:1,z:"DTA",adr:"X Change Plaza, Building No. 53E, Zone 5, Road 5E, GIFT City",src:["dir"],off:[1.6,-3.4],dk:"xchange",
+ f:[["The only directory address in Zone 5",["dir"]]]}];
+BLD.forEach(b=>{b.t=[...(b.pre||[]),...dirOf(b.dk)];const c={};b.t.forEach(t=>{const k=(t[3]||'S')[0];c[k]=(c[k]||0)+1;});b.mix=Object.entries(c).sort((x,y)=>y[1]-x[1]);b.y=b.mix.slice(0,2).map(([k,n])=>[SECN[k][2],SECN[k][1]+' '+n]);b.dom=b.mix.length?b.mix[0][0]:'S';});
 const UT=[
 {id:"u1",w:1,n:"Receiving station, district cooling II, STP I",sh:"★ POWER · COOLING",p:pp([489,601]),off:[-5.6,4.6],adr:"Master-plan labels: 220 kV receiving station, DCS II, STP I (3 MLD)",f:[["India's first district cooling system: 10,000 TR running since April 2015, of 180,000 TR planned",["rehva","dcs"]],["GIFT City's infrastructure page describes dual 66/33 kV receiving stations with redundant sources",["infra"]]]},
 {id:"u2",w:1,n:"Waste collection and sewage plant II",sh:"★ AWCS · STP II",p:pp([474,582]),off:[-6.4,-1.6],adr:"Master-plan labels: SWM II (10 T), AWCS I (5 T), STP II (10 MLD)",f:[["Billed by GIFT City as India's first automated waste management: a fully automated plant with chutes, bins and a pipeline network",["infra"]],["24x7 metered water supply and sewage recycling aimed at near-zero discharge",["infra"]]]},
 {id:"u3",n:"Sewage treatment plant III",sh:"STP III",p:pp([446,562]),off:[-5.8,-4.4],adr:"Master-plan label: STP III (12 MLD)",f:[["Treated sewage is piped back for reuse through the utility tunnel",["infra"]]]}];
 const used=new Set();const lab0=n=>{const q=PLAN.blocks.find(b=>b[0]===n);return q?pp([q[1],q[2]]):null};
-BLD.forEach(b=>{b.p=lab0(b.at);b.k='b'});UT.forEach(u=>u.k='u');
+BLD.forEach(b=>{b.p=b.ap?pp(b.ap):lab0(b.at);b.k='b'});UT.forEach(u=>u.k='u');
 [...BLD,...UT].forEach(o=>{const h=land.filter(h=>!used.has(h)).sort((a,b)=>d(a,o.p)-d(b,o.p))[0];used.add(h);h.o=o;o.h=h;});
 const NOTPLACED=[
+["Bank of Baroda's IFSC office in GIFT One","24th floor of GIFT One; the master plan doesn't label that tower","dir"],
+["4 firms in Block 11 with no plot number","ArcelorMittal Treasury Centre India, Geshipping, TMF Services India, Transworld Shipping","dir"],
+["27 more directory entries","19 registered outside GIFT City, 4 with no address and 4 with no building named","dir"],
 ["GIFT One and GIFT Two","Twin towers of 29 and 28 storeys, built by IL&FS; both 123 m","wiki","ctbuh"],
 ["SBI and LIC towers","Listed among commercial buildings that have come up","desh"],
 ["WTC GIFT City","A World Trade Centre was proposed in 2014","wiki"],
@@ -384,15 +1187,17 @@ const FCNR=[["UAE",30367.22,57.49,3249,282],["Hong Kong",5786.88,10.95,603,72],[
 // ---------- render ----------
 const ICON={pal:'M-.45 .35h.9v-.5l-.45-.3-.45.3z',ex:'M-.4 .35v-.3h.18v.3zm.3 0v-.6h.18v.6zm.3 0v-.45h.18v.45z',gold:'M-.45 .3l.15-.35h.6l.15.35z',tw:'M-.18 .4v-.8h.36v.8z',bank:'M-.42 .35h.84v-.1h-.84zm.06-.14v-.3h.14v.3zm.24 0v-.3h.14v.3zm.24 0v-.3h.14v.3zM-.45-.15l.45-.27.45.27z',hot:'M-.35 .35v-.6h.7v.6z',soc:'M0-.38a.36.36 0 1 0 .001 0z',uni:'M-.45-.12l.45-.26.45.26zm.07.05h.76v.42h-.76z',hos:'M-.1-.38h.2v.28h.28v.2h-.28v.28h-.2v-.28h-.28v-.2h.28z',won:'M0-.45l.13.3.32.03-.24.21.07.32L0 .25l-.28.16.07-.32-.24-.21.32-.03z',pow:'M.05-.45l-.3.5h.2l-.05.4.3-.5h-.2z',dat:'M-.35-.3h.7v.18h-.7zm0 .24h.7v.18h-.7zm0 .24h.7v.18h-.7z',met:'M-.38.32v-.64l.38.36.38-.36v.64h-.14v-.32l-.24.22-.24-.22v.32z'};
 ICON.coin='M0-.42a.42.42 0 1 0 .001 0zM-.08-.25h.16v.5h-.16z';ICON.gear='M0-.45l.12.18.2-.06.02.21.2.08-.11.18.11.18-.2.08-.02.21-.2-.06L0 .45l-.12-.18-.2.06-.02-.21-.2-.08.11-.18-.11-.18.2-.08.02-.21.2.06z';
-const LENS=[["map","Map"],["zone","Zones"],["blocks","Blocks"],["bld","Buildings"],["util","Utilities"],["trade","Trade routes"]];
+const LENS=[["map","Map"],["sect","Sectors"],["zone","Zones"],["blocks","Blocks"],["bld","Buildings"],["util","Utilities"],["trade","Trade routes"]];
 let lens='map',sel=null;
 function fill(h){
   if(h.t==='out')return lens==='map'||lens==='trade'?(h.sh<.32?'#4a6136':h.sh<.56?'#8f8c4d':['#6b7b44','#738349','#66743f'][Math.floor(h.sh*30)%3]):'#3a4434';
   const v=Math.floor(h.sh*3);
   if(lens==='zone')return h.zone==='SEZ'?['#2a8a7e','#2d9385','#28837a'][v]:['#8c7546','#94804f','#86703f'][v];
   if(lens==='map'||lens==='trade')return h.art==='sez'?['#aebfc0','#b6c6c7','#a7b8b9'][v]:h.art==='river'?['#8fae6a','#97b672','#88a663'][v]:['#cdbf92','#d4c69a','#c6b78a'][v];
+  if(lens==='sect'&&h.o&&h.o.k==='b')return SECN[h.o.dom][3];
   return h.zone==='SEZ'?'#3b5550':'#4d4a38';
 }
+function donut(b){const h=b.h,r=.92,C=2*Math.PI*r,N=b.t.length||1;let off=0,o='';for(const [k,n] of b.mix){const L=C*n/N;o+=`<circle cx="${h.x}" cy="${h.y}" r="${r}" fill="none" stroke="${SECN[k][3]}" stroke-width=".22" stroke-dasharray="${L.toFixed(3)} ${(C-L).toFixed(3)}" stroke-dashoffset="${(-off).toFixed(3)}" transform="rotate(-90 ${h.x} ${h.y})" pointer-events="none"/>`;off+=L;}return o;}
 const svg=document.getElementById('map');
 const hexPts=(x,y,k=.985)=>[...Array(6)].map((_,i)=>{const a=Math.PI/180*(60*i-30);return (x+k*Math.cos(a)).toFixed(3)+','+(y+k*Math.sin(a)).toFixed(3)}).join(' ');
 const pl=(P,st,close)=>`<${close?'polygon':'polyline'} points="${P.map(q=>q[0].toFixed(2)+','+q[1].toFixed(2)).join(' ')}" ${close?'':'fill="none"'} ${st} pointer-events="none"/>`;
@@ -413,7 +1218,8 @@ function cityArt(h){const r=(i)=>hash(h.c,h.r,i);let s='';
 function hero(x,y,fl){const h=fl?.55+fl*.07:1.3;return `<ellipse cx="${x+.12}" cy="${y+.42}" rx=".62" ry=".18" fill="#0007"/>`+box(x,y+.3,.3,h,['#a9c8dc','#7fa2b9','#f4fbff'],true)+`<polygon points="${x-.3},${y+.3-h} ${x},${y+.3-h-.165} ${x+.3},${y+.3-h} ${x},${y+.3-h+.165}" fill="none" stroke="#e2b552" stroke-width=".05"/>`;}
 function plant(x,y){return `<ellipse cx="${x+.05}" cy="${y+.34}" rx=".55" ry=".15" fill="#0006"/>`+box(x-.12,y+.3,.3,.32,['#cfd5da','#aab3ba','#eef1f3'],false)+`<path d="M${x+.24} ${y+.32}v-.55q.13-.09.26 0v.55z" fill="#9aa4ab"/><ellipse cx="${x+.37}" cy="${y-.23}" rx=".13" ry=".045" fill="#e6ebee"/><path d="M${x+.3} ${y-.3}q.05-.15.12-.25" stroke="#ffffffaa" stroke-width=".05" fill="none"/>`;}
 function yicon(k,x,y,c){return `<g transform="translate(${x},${y}) scale(.38)"><path d="${ICON[k]||ICON.coin}" fill="${c}"/></g>`;}
-function banner(o){const h=o.h,bx=h.x+o.off[0],by=h.y+o.off[1],isB=o.k==='b',txt=o.sh,w=Math.max(3,txt.length*.27+1.4);
+function bw(o){let w=Math.max(3,o.sh.length*.27+1.4);if(o.k==='b'&&o.y){let c=.35;for(const [,lb] of o.y)c+=lb.length*.17+.75;w=Math.max(w,c);}return w;}
+function banner(o){const h=o.h,bx=h.x+o.off[0],by=h.y+o.off[1],isB=o.k==='b',txt=o.sh,w=bw(o);
   const col=isB?'#6b4fb0':'#9c5a20';
   let s=`<line x1="${h.x}" y1="${h.y-.5}" x2="${bx}" y2="${by+.4}" stroke="#f3e6c4" stroke-opacity=".7" stroke-width=".05"/><g class="bn" data-o="${o.id}" style="cursor:pointer" transform="translate(${bx} ${by}) scale(.7) translate(${-bx} ${-by})">`;
   s+=`<rect x="${bx-w/2}" y="${by-.38}" width="${w}" height=".76" rx=".14" fill="#141e2af2" stroke="#e2b552" stroke-width=".06"/>`;
@@ -452,8 +1258,9 @@ function draw(){
   for(const h of land){o+=`<polygon class="hx" data-i="${H.indexOf(h)}" points="${hexPts(h.x,h.y)}" fill="${fill(h)}" stroke="#0c131930" stroke-width=".035"/>`;}
   if(LAY.city){o+=pl([...OUT,OUT[0]],'stroke="#9b7fe0" stroke-opacity=".5" stroke-width=".6" stroke-linejoin="round"');
   o+=pl([...OUT,OUT[0]],'stroke="#e2b552" stroke-width=".1" stroke-dasharray=".5 .25"');}
-  if(lens==='map'||lens==='trade'){let a='';for(const h of [...land].sort((p,q)=>p.y-q.y)){if(h.o)a+=h.o.k==='b'?hero(h.x,h.y,h.o.fl):plant(h.x,h.y);else if(LAY.art)a+=cityArt(h);}o+=`<g pointer-events="none">${a}</g>`;}
-  else{for(const h of land)if(h.o)o+=`<g pointer-events="none">${h.o.k==='b'?hero(h.x,h.y,h.o.fl):plant(h.x,h.y)}</g>`;}
+  if(lens==='map'||lens==='trade'){let a='';for(const h of [...land].sort((p,q)=>p.y-q.y)){if(h.o)a+=h.o.k==='b'?hero(h.x,h.y,h.o.fl||Math.min(18,4+h.o.t.length/9)):plant(h.x,h.y);else if(LAY.art)a+=cityArt(h);}o+=`<g pointer-events="none">${a}</g>`;}
+  else{for(const h of land)if(h.o)o+=`<g pointer-events="none">${h.o.k==='b'?hero(h.x,h.y,h.o.fl||Math.min(18,4+h.o.t.length/9)):plant(h.x,h.y)}</g>`;}
+  if(lens==='sect')for(const b of BLD)o+=donut(b);
   if(LAY.sez)o+=pl([...SEZP,SEZP[0]],'stroke="#ff6b5e" stroke-width=".16" stroke-dasharray=".45 .22"');
   if(RESON)o+=resources();
   if(lens==='blocks'||LAY.blocks)for(const b of BLK)if(/^\d+[A-Z]?$/.test(b.n))o+=`<text x="${b.p[0].toFixed(2)}" y="${(b.p[1]+.25).toFixed(2)}" font-size=".62" font-weight="700" fill="#ece4d0" text-anchor="middle" stroke="#0c1319" stroke-width=".18" paint-order="stroke" font-family="Source Sans 3,sans-serif" pointer-events="none">${b.n}</text>`;
@@ -472,7 +1279,8 @@ function draw(){
 const LEG={map:[['#b6c6c7','SEZ'],['#d4c69a','DTA'],['#97b672','Riverfront DTA'],['#ff6b5e','SEZ line'],['#e2b552','City line'],['#2f6f9a','Sabarmati'],['#6b7b44','Art is illustrative; zones, blocks and named buildings are data']],
 zone:[['#2a8a7e',`SEZ · ${nS} hexes, ${(nS/N*100).toFixed(0)}% (gazetted 29%)`],['#8c7546','DTA (official 625 acres)'],['#ff6b5e','SEZ boundary, master plan']],
 blocks:[['#ece4d0','Block numbers as printed on the master plan']],
-bld:[['#6b4fb0','Building · number = tenants named in official filings']],
+bld:[['#6b4fb0','Building · number = firms at this address in IFSCA\'s directory']],
+sect:Object.values(SECN).filter((v,i)=>i<11).map(v=>[v[3],v[1]]).concat([['#3b5550','Ring = mix of firms in the building']]),
 util:[['#9c5a20','Utility plants labelled on the master plan']],
 trade:[['#e2b552','FCNR(B) deposits by depositor country, Sep 2026'],['#141e2a','Line width = share · directions approximate']]};
 function lensBar(){document.getElementById('lenses').innerHTML=LENS.map(l=>`<button aria-pressed="${l[0]===lens}" data-l="${l[0]}">${l[1]}</button>`).join('')+`<div class="legend">${LEG[lens].map(x=>`<span><i style="background:${x[0]}"></i>${x[1]}</span>`).join('')}</div>`;}
@@ -537,7 +1345,7 @@ economy:()=>`<div class="sect">Economy</div>
   ${hbar([["Banking and finance",27.88,"#e2b552","$27.9B"],["NBFCs",23.39,"#e2b552","$23.4B"],["Petrochemicals",5.40,"#e07b39","$5.4B"],["Power",4.23,"#e07b39","$4.2B"],["Renewable energy",4.16,"#7fc27a","$4.2B"],["Telecom",2.57,"#8fb3dd","$2.6B"],["Electronic systems",2.22,"#8fb3dd","$2.2B"],["Metals",2.13,"#9fadb8","$2.1B"],["Other sectors",62.18,"#3a4b5a","$62.2B"]],'',62.18)}
   <p class="src" style="margin:0">Total credit exposure $160.7B.${cite('bul')}</p>`,
 trade:()=>`<div class="sect">Trade routes</div>
-  <p style="margin:0 0 6px">In 2026 the RBI's FCNR(B) swap window sent NRI dollar deposits through GIFT City's banks: $52.8B across 5,896 accounts by 30 Sep 2026.${cite('bul')}</p>
+  <p style="margin:0 0 6px">Under the RBI's 2026 swap window for FCNR(B) deposits, GIFT City's banks disbursed $52.8B of FCNR(B) leverage loans across 5,896 accounts. Shares below are by borrower country, as of 30 Sep 2026.${cite('bul')}</p>
   ${hbar(FCNR.map(f=>[f[0]+` · ${f[3].toLocaleString('en-US')} accounts`,f[2],'#e2b552',f[2].toFixed(1)+'%']).concat([["Others · 809 accounts",11.83,'#3a4b5a','11.8%']]),'',57.49)}
   <div class="sect" style="font-size:16px">Where the banks' exposure sits</div>
   ${hbar([["India",68.39],["UAE",10.57],["USA",3.64],["Singapore",2.87],["Hong Kong",2.00],["UK",1.94],["Mauritius",1.72],["Netherlands",1.53],["Others",7.34]].map(r=>[r[0],r[1],'#3fbfae',r[1].toFixed(1)+'%']),'',68.39)}
@@ -553,14 +1361,22 @@ function city(){
   <div class="tabs" role="tablist">${[['citizens','Citizens'],['workforce','Workforce'],['districts','Districts'],['economy','Economy'],['trade','Trade'],['unmapped','Not mapped']].map(t=>`<button role="tab" aria-selected="${t[0]===tab}" data-t="${t[0]}">${t[1]}</button>`).join('')}</div>
   <div>${TABS[tab]()}</div>`;
 }
+function whoInside(o){if(!o.t.length)return '<div class="sect" style="margin-top:14px">Who\'s inside</div><p class="src">No firm in IFSCA\'s directory gives this address.</p>';
+  const mix=o.mix.map(([k,n])=>`<span title="${SECN[k][0]}" style="display:inline-flex;align-items:center;gap:5px;margin:0 10px 6px 0;font-size:14px"><i class="dot" style="background:${SECN[k][3]}"></i>${SECN[k][1]} <b>${n}</b></span>`).join('');
+  const bar=`<div style="display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0 8px">${o.mix.map(([k,n])=>`<i style="flex:${n};background:${SECN[k][3]}"></i>`).join('')}</div>`;
+  const groups=o.mix.map(([k])=>[k,o.t.filter(t=>(t[3]||'S')[0]===k)]).filter(g=>g[1].length);
+  return `<div class="sect" style="margin-top:14px">Who's inside · ${o.t.length} firms</div>${bar}<div>${mix}</div>${o.t.length>12?'<input id="tfilter" type="search" placeholder="Filter firms" aria-label="Filter firms in this building" style="width:100%;min-height:40px;border-radius:8px;border:1px solid var(--ln);background:#0c1319;color:var(--ink);padding:6px 12px;font-size:16px;margin:4px 0 8px">':''}`+
+   groups.map(([k,ts])=>`<div style="margin-top:8px;color:${SECN[k][3]};font-weight:700;font-size:14px;letter-spacing:.04em">${SECN[k][0].toUpperCase()} · ${ts.length}</div><ul class="tenants">${ts.map(t=>`<li><span>${t[0]}${t[2]!=='dir'?cite(t[2]):''}</span><small>${t[1]}</small></li>`).join('')}</ul>`).join('')+
+   `<p class="src" style="margin:6px 0 0">Every firm whose registered address in IFSCA's directory is this building, grouped by its main licence.${cite('dir')} Funds and schemes are counted through their managers.</p>`;}
 function bview(o){
   const isB=o.k==='b';
   panel.innerHTML=`<button class="back">← City view</button><div class="kind" style="letter-spacing:.18em;color:var(--mu)">${isB?'BUILDING VIEW · '+(o.z==='SEZ'?'GIFT SEZ':'GIFT DTA'):'UTILITY VIEW · MASTER PLAN'}</div>
-  <div class="cv-head" style="margin-top:10px"><div class="hexbadge" style="${isB?'':'background:#9c5a20;box-shadow:inset 0 0 0 4px #f0b07a'}">${isB?(o.fl||'—'):'⚡'}</div><div><h2 style="font-size:26px;margin:0;color:#f3e6c4">${o.n}</h2><div class="src" style="font-size:14px">${isB&&o.fl?o.fl+' floors · ':''}Block label ${isB?o.at:'on plan'}</div><span class="ribbon" style="font-size:13px">${isB?o.t.length+' NAMED TENANTS':'INFRASTRUCTURE'}</span></div></div>
+  <div class="cv-head" style="margin-top:10px"><div class="hexbadge" style="${isB?'':'background:#9c5a20;box-shadow:inset 0 0 0 4px #f0b07a'}">${isB?(o.fl||'—'):'⚡'}</div><div><h2 style="font-size:26px;margin:0;color:#f3e6c4">${o.n}</h2><div class="src" style="font-size:14px">${isB&&o.fl?o.fl+' floors · ':''}Block label ${isB?o.at:'on plan'}</div><span class="ribbon" style="font-size:13px">${isB?o.t.length+' FIRMS':'INFRASTRUCTURE'}</span></div></div>
   <p style="margin:14px 0 0"><b>Official address:</b> ${o.adr}${cite(...(o.src||['brochure']))}</p>
-  ${isB?`<div class="sect" style="margin-top:14px">Who's inside</div>${o.t.length?'':'<p class="src">No tenant of this building is named in the filings used here.</p>'}<ul class="tenants">${o.t.map(t=>`<li><span>${t[0]}${cite(t[2])}</span><small>${t[1]}</small></li>`).join('')}</ul><p class="src" style="margin:0">Tenants named in IFSCA filings, exchange directories and company pages. Not a complete list.</p>`:''}
+  ${isB?whoInside(o):''}
   <div class="sect" style="margin-top:14px">Notes</div><ul class="facts">${o.f.map(f=>`<li>${f[0]}${cite(...f[1])}</li>`).join('')}</ul>
-  <p class="src" style="margin-top:12px">Placed on the hex nearest the label printed on the master plan.</p>`;
+  <p class="src" style="margin-top:12px">${o.apx?'The master plan labels the block but not this plot, so the hex is approximate within Block '+o.at.split('-')[0]+'.':'Placed on the hex nearest the label printed on the master plan.'}</p>`;
+  const fi=panel.querySelector('#tfilter');if(fi)fi.addEventListener('input',()=>{const v=fi.value.toLowerCase();panel.querySelectorAll('.tenants li').forEach(li=>li.style.display=li.textContent.toLowerCase().includes(v)?'':'none');});
 }
 function tile(h){
   if(h.o)return bview(h.o);
@@ -575,7 +1391,7 @@ svg.addEventListener('click',e=>{if(moved)return;const b=e.target.closest('.bn')
 
 // ---------- advisors ----------
 const ADV=[
-["Banking advisor","$196.09B","IBU assets, 30 Sep 2026",`42 IFSC Banking Units registered, 38 operating.${cite('bul')} Assets were $14B in Sep 2020${cite('ani')} and $120.7B at end-June 2026.${cite('raj')} By 30 Sep, $52.8B of FCNR(B) deposits had come through them, 57% from the UAE.${cite('bul')}`,"Nearly half of the climb since 2020 came in 2026 alone. Watch whether it lasts once the swap window closes.",['bul']],
+["Banking advisor","$196.09B","IBU assets, 30 Sep 2026",`42 IFSC Banking Units registered, 38 operating.${cite('bul')} Assets were $14B in Sep 2020${cite('ani')} and $120.7B at end-June 2026.${cite('raj')} Under the RBI's FCNR(B) swap window, 20 of them disbursed $52.8B of leverage loans by its close on 31 August; 57% went to borrowers in the UAE.${cite('bul')}`,"Nearly half of the climb since 2020 came in 2026 alone. Watch whether it lasts once the swap window closes.",['bul']],
 ["Markets advisor","$107B+","Avg monthly exchange turnover, Q2 2026-27",`GIFT Nifty set a monthly record of $130.40B in Nov 2026.${cite('nifty')} Debt listings were $13.4B+ in the quarter.${cite('ifsca')}`,"GIFT Nifty is this city's best-known product: India's index, traded in dollars.",['ifsca']],
 ["Funds advisor","$48.85B","Cumulative fund commitments, Sep 2026",`246 fund management entities running 425 schemes; $26.31B actually raised.${cite('bh')} In March 2026 it was 217 managers and $39B+ of commitments.${cite('trib')}`,"Commitments grew by about a quarter in six months.",['bh']],
 ["Leasing advisor","450 | 44","Aviation assets | ships leased, Sep 2026",`41 aircraft lessors and 42 ship lessors are registered.${cite('bh')} Up from 303 aviation assets and 28 ships in September 2025.${cite('pe1')}`,"Leasing is a quiet trade route. The planes fly elsewhere, but the contracts sit here.",['bh']],
@@ -617,7 +1433,7 @@ chart('c2',E,'#3fbfae',2024.8,v=>Math.round(v).toLocaleString('en-IN'));
 
 // ================= app features from the original: resources, highlights, minimap, search, advisors, almanac, share, help =================
 const ALL=[...BLD,...UT];
-function resources(){let s='';const RI=[['bifc','ex','#3fbfae'],['bifc','gold','#e2b552'],['sig','ex','#3fbfae'],['pragya','pal','#b49cf0'],['pragya2','uni','#8fb3dd'],['nila','uni','#8fb3dd'],['gh','pal','#b49cf0'],['acc2','soc','#7fc27a'],['u1','pow','#e07b39'],['u1','won','#e2b552'],['u2','won','#e2b552'],['u3','dat','#5fa8e0']];
+function resources(){let s='';const RI=[['bifc','ex','#3fbfae'],['bifc','gold','#e2b552'],['sig','ex','#3fbfae'],['ifscahq','pal','#b49cf0'],['pragya2','uni','#8fb3dd'],['nila','uni','#8fb3dd'],['gh','pal','#b49cf0'],['acc2','soc','#7fc27a'],['u1','pow','#e07b39'],['u1','won','#e2b552'],['u2','won','#e2b552'],['u3','dat','#5fa8e0']];
   const cnt={};for(const [id,ic,c] of RI){const o=ALL.find(x=>x.id===id),h=o.h,k=cnt[id]=(cnt[id]||0)+1,x=h.x+.55-(k-1)*.62,y=h.y+.55;
     s+=`<g pointer-events="none"><circle cx="${x}" cy="${y}" r=".3" fill="#101820" stroke="${c}" stroke-width=".07"/><g transform="translate(${x},${y}) scale(.48)"><path d="${ICON[ic]}" fill="${c}"/></g></g>`;}
   return s;}
@@ -658,10 +1474,10 @@ const ADVS=[
 {id:'power',ic:'⚡',who:'Minister of Power',t:'Energy & utilities',sub:'The shared plant under the towers.',body:()=>tiles([['District cooling','10,000 TR','running since Apr 2015 · 180,000 TR planned'],['Utility tunnel','16 km','planned · 5.5 km operating · 5 km being built'],['Power','220 kV','receiving station on the plan · dual 66/33 kV per GIFT City']])+`<p class="src">${cite('rehva','dcs','desh','brochure','infra')}</p>`+hl([['Sewage treatment plant III',12,'12 MLD','u3','#5fa8e0'],['Sewage treatment plant II',10,'10 MLD','u2','#5fa8e0'],['Solid waste management II',10,'10 t','u2','#9fadb8'],['Automated waste collection I',5,'5 t','u2','#9fadb8'],['Sewage treatment plant I',3,'3 MLD','u1','#5fa8e0']],12)+`<p class="src">Capacities as labelled on the master plan.${cite('brochure')} Hover a row to find the plant on the map.</p>`},
 {id:'treas',ic:'🏛',who:'Treasurer',t:'Banking',sub:'IFSC Banking Units: what they hold and who they lend to.',body:()=>tiles([['IBU assets','$196.09B','30 Sep 2026 · $143.2B in July'],['Banks','42 | 38','registered | operating'],['Transactions','$349.02B','during Jul–Sep 2026']])+`<p class="src">${cite('bul','bh')}</p><div class="sect" style="font-size:16px">Who they lend to · $B, Sep 2026</div>`+hl([['Banking and finance',27.88,'$27.9B'],['NBFCs',23.39,'$23.4B'],['Petrochemicals',5.40,'$5.4B'],['Power',4.23,'$4.2B'],['Renewable energy',4.16,'$4.2B','','#7fc27a'],['Telecom',2.57,'$2.6B'],['Electronic systems',2.22,'$2.2B'],['Metals',2.13,'$2.1B'],['Chemicals',2.03,'$2.0B'],['Pharmaceuticals',1.93,'$1.9B'],['Oil and gas',1.78,'$1.8B'],['Other sectors',62.18,'$62.2B','','#3a4b5a']],62.18,'bifc')+`<p class="src">Total credit exposure $160.7B.${cite('bul')} Named bank tenant on the map: SMBC in Brigade's tower.</p>`},
 {id:'markets',ic:'📈',who:'Master of Markets',t:'Capital markets',sub:'Exchanges, brokers and the GIFT Nifty.',body:()=>tiles([['Avg monthly turnover','$107.57B','Jul–Sep 2026'],['Debt listed','$85.91B','cumulative · $13.40B this quarter'],['GAP clients','3.66M','onboarded by global access providers']])+`<p class="src">${cite('bh','bul')}</p>`+hl(T1.filter(r=>r[0]==='Capital market').sort((a,b)=>b[3]-a[3]).map(r=>[r[1],r[3],String(r[3]),'bifc,sig','#3d7fbf']),105)+`<p class="src">Registrations, Sep 2026.${cite('bul')} Exchanges sit in Brigade's tower (NSE IX) and The Signature (India INX).</p>`},
-{id:'funds',ic:'💰',who:'Steward of Funds',t:'Fund management',sub:'Managers, schemes and the money committed.',body:()=>tiles([['Fund managers','246','Sep 2026 · 235 in June'],['Schemes','425','Sep 2026 · 401 in June'],['Committed | raised','$48.85B | $26.31B','cumulative, non-retail']])+`<p class="src">${cite('bh','bul')}</p>`+hl([['Mar 2026',39,'$39B+','','#8d6fe0'],['Sep 2026',48.85,'$48.85B','pragya,nila','#6b4fb0']],48.85)+`<p class="src">Commitments, March vs September 2026.${cite('trib','bh')} Fund-manager tenant on the map: the CapitaLand India IFSC Fund's manager, Block 11.</p>`},
+{id:'funds',ic:'💰',who:'Steward of Funds',t:'Fund management',sub:'Managers, schemes and the money committed.',body:()=>tiles([['Fund managers','246','Sep 2026 · 235 in June'],['Schemes','425','Sep 2026 · 401 in June'],['Committed | raised','$48.85B | $26.31B','cumulative, non-retail']])+`<p class="src">${cite('bh','bul')}</p>`+hl([['Mar 2026',39,'$39B+','','#8d6fe0'],['Sep 2026',48.85,'$48.85B','pragya,nila','#6b4fb0']],48.85)+`<p class="src">Commitments, March vs September 2026.${cite('trib','bh')} Hover a building below to see where the fund managers sit.</p>`},
 {id:'risk',ic:'🛡',who:'Keeper of Risk',t:'Insurance',sub:'Insurers and brokers writing global risk from GIFT.',body:()=>tiles([['Insurers | intermediaries','41 | 38','Sep 2026'],['Premium written','$577.51M','by IFSC insurance offices, Jul–Sep 2026 (provisional)'],['Premium transacted','$179.20M','by intermediaries, Jul–Sep 2026 (provisional)']])+`<p class="src">${cite('bh')}</p>`},
 {id:'lease',ic:'✈',who:'Master of Leases',t:'Aircraft & ship leasing',sub:'Planes and ships owned through GIFT City.',body:()=>tiles([['Lessors','41 | 42','aircraft | ship, Sep 2026'],['Assets leased','450 | 44','aviation assets | ships'],['Bank financing','$679.29M','from IBUs to lessors, outstanding']])+`<p class="src">${cite('bh')}</p>`+hl([['Aviation assets, Sep 2025',303,'303'],['Aviation assets, Sep 2026',450,'450'],['Ships, Sep 2025',28,'28','','#5fa8e0'],['Ships, Sep 2026',44,'44','','#5fa8e0']],450)+`<p class="src">${cite('pe1','bh')}</p>`},
-{id:'trade',ic:'⚓',who:'Master of Trade',t:'Commerce',sub:'Where the deposits come from, where the exposure goes.',body:()=>`<p style="margin:0">FCNR(B) deposits routed through GIFT City's banks: $52.8B across 5,896 accounts by 30 Sep 2026.${cite('bul')}</p>`+hl(FCNR.map(f=>[f[0]+' · '+f[3].toLocaleString('en-US')+' accounts',f[2],f[2].toFixed(1)+'%']),57.49)+`<button class="ab" onclick="lens='trade';lensBar();{const w=Math.max(VB[2],40);VB=[CB[0]-w/2,CB[1]-w*.36,w,w*.72];setVB();}draw();">Show trade routes on the map</button>`},
+{id:'trade',ic:'⚓',who:'Master of Trade',t:'Commerce',sub:'Where the FCNR(B) loans went, where the exposure goes.',body:()=>`<p style="margin:0">FCNR(B) leverage loans disbursed by GIFT City's banks: $52.8B across 5,896 accounts, by borrower country (30 Sep 2026).${cite('bul')}</p>`+hl(FCNR.map(f=>[f[0]+' · '+f[3].toLocaleString('en-US')+' accounts',f[2],f[2].toFixed(1)+'%']),57.49)+`<button class="ab" onclick="lens='trade';lensBar();{const w=Math.max(VB[2],40);VB=[CB[0]-w/2,CB[1]-w*.36,w,w*.72];setVB();}draw();">Show trade routes on the map</button>`},
 {id:'scholar',ic:'🎓',who:'Royal Scholar',t:'Knowledge',sub:'Foreign branch campuses inside the IFSC.',body:()=>tiles([['Branch campuses','3','registered with IFSCA, Sep 2026'],['First registered','Deakin','9 Jan 2024'],['UOW','Level 6','Pragya II, Block 15']])+`<p class="src">${cite('bul','ifscaU')}</p>`+hl([['University of Wollongong India · Pragya II',1,'registered Nov 2024','pragya2','#8fb3dd'],['Deakin University · Block 11',1,'open Jul 2024','nila','#8fb3dd'],["Queen's Belfast (Jan 2026 intake), Coventry (in-principle)",1,'announced','','#3a4b5a']],1)},
 {id:'census',ic:'👥',who:'Keeper of the Census',t:'People',sub:'Who works in the IFSC.',body:()=>tiles([['Employed in IFSC','9,471','Sep 2026 · +41.8% in a year'],['Direct | indirect','7,602 | 1,869','as reported by units'],['City-wide estimate','~27,000','as of March 2026, GIFT City release of June 2026']])+`<p class="src">${cite('bul','asia')}</p>`+hl(EMP.map(e=>[e[0],e[1],e[1].toLocaleString('en-US'),'','#8d6fe0']),9471)},
 {id:'survey',ic:'🗺',who:'Surveyor General',t:'Land',sub:'The plan, the zones and what has been built.',body:()=>tiles([['City','886 acres','358.4 ha'],['SEZ','261 acres','105.44 ha gazetted'],['Buildings','71 approved','25 open · 37 rising (Nov 2025)']])+`<p class="src">${cite('wiki','gaz','desh')}</p>`+hl(BLD.map(b=>[b.n,b.t.length,b.t.length+' tenants',b.id,'#6b4fb0']),9)},
@@ -677,6 +1493,9 @@ function explorer(){const rows=T1.slice().sort((a,b)=>{const k=xSort[0];return (
   return `<div class="sect" style="font-size:16px">Registrations by category, Jun → Sep 2026</div>${sc}<p class="src">Gold dots grew during the quarter. Schemes (401 → 425) sit off the top of the scale.${cite('bul')}</p>
   <div style="overflow-x:auto"><table class="xt"><thead><tr>${['Segment','Category','Jun 2026','Sep 2026','Change'].map((h,i)=>`<th data-c="${i}">${h}${xSort[0]===i?(xSort[1]>0?' ▲':' ▼'):''}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n" style="color:${r[3]>r[2]?'#8fe39a':'var(--mu)'}">${r[3]-r[2]>0?'+':''}${r[3]-r[2]}</td></tr>`).join('')}</tbody></table></div>
   <div class="sect" style="font-size:16px;margin-top:10px">Named tenants</div><div style="overflow-x:auto"><table class="xt"><thead><tr><th>Tenant</th><th>Unit</th><th>Building</th></tr></thead><tbody>${BLD.flatMap(b=>b.t.map(t=>`<tr class="hlist" data-hl="${b.id}"><td>${t[0]}${cite(t[2])}</td><td>${t[1]}</td><td>${b.n}</td></tr>`)).join('')}</tbody></table></div>`;}
+function whereSec(k){const rows=BLD.map(b=>[b,(b.mix.find(m=>m[0]===k)||[0,0])[1]]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);if(!rows.length)return'';const mx=rows[0][1];
+  return `<div class="sect" style="font-size:16px">Where they sit · ${SECN[k][0].toLowerCase()} by building</div>`+hl(rows.map(([b,n])=>[b.n,n,n+' firm'+(n>1?'s':''),b.id,SECN[k][3]]),mx)+`<p class="src">Registered addresses in IFSCA's directory.${cite('dir')} Hover to find each building; click to open it.</p>`;}
+for(const [id,k] of [['treas','B'],['markets','C'],['funds','F'],['risk','I'],['lease','L']]){const a=ADVS.find(x=>x.id===id);if(a){const f0=a.body;a.body=()=>f0()+whereSec(k);}}
 const sheet=document.getElementById('advsheet'),abody=document.getElementById('advbody');
 function openAdv(id){advCur=id||advCur;sheet.hidden=false;document.getElementById('advtabs').innerHTML=ADVS.map(a=>`<button role="tab" aria-selected="${a.id===advCur}" data-a="${a.id}" title="${a.t}: ${a.who}">${a.ic}</button>`).join('');
   const a=ADVS.find(x=>x.id===advCur);abody.innerHTML=`<div class="cv-head" style="grid-template-columns:56px minmax(0,1fr)"><div class="hexbadge" style="width:56px;height:62px;font-size:24px">${a.ic}</div><div><div class="src" style="letter-spacing:.14em;text-transform:uppercase">${a.who}</div><h2 style="font-size:28px;margin:0;color:#f3e6c4">${a.t}</h2><div class="src" style="font-size:15px">${a.sub}</div></div></div>${a.body()}`;}
@@ -694,8 +1513,8 @@ const dlg=document.getElementById('dlg'),dnav=document.getElementById('dlgnav'),
 const ALM={
 about:['About this map',()=>document.querySelector('.alm>div').innerHTML],
 yields:['Yields',()=>`<h2>Yields</h2><p>Civilization's yields mapped onto real GIFT IFSC measures.</p><table class="xt"><tbody>${[['Gold','Bank assets of IFSC Banking Units, $196.09B (30 Sep 2026)','bul'],['Production','Average monthly turnover of IFSC exchanges, $107.57B (Jul–Sep 2026)','bh'],['Funds','Cumulative fund commitments, $48.85B','bh'],['Trade','Aviation assets and ships leased, 450 and 44','bh'],['Science','International branch campuses registered, 3','bul'],['Licences','IFSCA registrations and authorisations, 1,436 incl. 86 in-principle','bh'],['Jobs','People employed in the IFSC, 9,471','bul']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}${cite(r[2])}</td></tr>`).join('')}</tbody></table>`],
-lenses:['Lenses',()=>`<h2>Lenses</h2><p>Lenses recolour the map. Press <b>L</b> to cycle.</p><ul class="facts"><li><b>Map:</b> zones with illustrative city art.</li><li><b>Zones:</b> SEZ and DTA from the master plan's SEZ line.</li><li><b>Blocks:</b> block numbers as printed on the plan.</li><li><b>Buildings:</b> towers where official addresses name tenants.</li><li><b>Utilities:</b> plants labelled on the plan.</li><li><b>Trade routes:</b> FCNR(B) deposits by depositor country, line width by share.</li></ul><p class="src">Karpathy's map has 19 continuous lenses built from county data. Nothing comparable is published per hectare inside GIFT City, so these lenses are categorical.</p>`],
-resources:['Resources',()=>`<h2>Resources</h2><p>Press <b>R</b> to put resource icons on tiles.</p><table class="xt"><tbody>${[['Exchange','NSE IX (Brigade tower), India INX (The Signature)'],['Bullion','IIBX (Brigade tower)'],['Regulator','IFSCA (Pragya Tower); GIFTCL (GIFT House)'],['Campus','UOW (Pragya II), Deakin (Block 11)'],['Power','220 kV receiving station'],['Wonder','District cooling II; automated waste collection I'],['Water','Sewage treatment plants I–III (3, 10, 12 MLD)']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join('')}</tbody></table>`],
+lenses:['Lenses',()=>`<h2>Lenses</h2><p>Lenses recolour the map. Press <b>L</b> to cycle.</p><ul class="facts"><li><b>Map:</b> zones with illustrative city art.</li><li><b>Zones:</b> SEZ and DTA from the master plan's SEZ line.</li><li><b>Blocks:</b> block numbers as printed on the plan.</li><li><b>Buildings:</b> towers where official addresses name tenants.</li><li><b>Utilities:</b> plants labelled on the plan.</li><li><b>Trade routes:</b> FCNR(B) loans disbursed by GIFT City banks, by borrower country; line width by share.</li></ul><p class="src">Karpathy's map has 19 continuous lenses built from county data. Nothing comparable is published per hectare inside GIFT City, so these lenses are categorical.</p>`],
+resources:['Resources',()=>`<h2>Resources</h2><p>Press <b>R</b> to put resource icons on tiles.</p><table class="xt"><tbody>${[['Exchange','NSE IX (Brigade tower), India INX (The Signature)'],['Bullion','IIBX (Brigade tower)'],['Regulator','IFSCA (IFSCA HQ, Block 12); GIFTCL (GIFT House)'],['Campus','UOW (Pragya II), Deakin (Block 11)'],['Power','220 kV receiving station'],['Wonder','District cooling II; automated waste collection I'],['Water','Sewage treatment plants I–III (3, 10, 12 MLD)']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join('')}</tbody></table>`],
 sources:['Sources',()=>`<h2>Sources</h2>`+document.getElementById('srcs').outerHTML]};
 let almCur='about';
 function openAlm(k){almCur=k||almCur;dlg.hidden=false;dnav.innerHTML='<b style="font-family:Cinzel,serif;color:var(--gold);padding:6px 12px">Almanac</b>'+Object.entries(ALM).map(([k,v])=>`<button data-k="${k}" aria-current="${k===almCur}">${v[0]}</button>`).join('');dbody.innerHTML=ALM[almCur][1]();dbody.scrollTop=0;}
@@ -744,6 +1563,16 @@ async function snap(){const W=2400,VBx=VB.slice(),H=Math.round(W*VBx[3]/VBx[2]),
 document.getElementById('bSnap').onclick=()=>snap().catch(()=>toast('Could not draw the image'));
 window.addEventListener('keydown',e=>{if(e.target.tagName!=='INPUT'&&e.key.toLowerCase()==='p'&&!e.ctrlKey&&!e.metaKey)document.getElementById('bSnap').click();});
 
+
+// banners: start just above each building, then push apart until none overlap (deterministic)
+(function layoutBanners(){const items=[...BLD,...UT].map(o=>{const W=bw(o)*.7+.25,Hh=(o.k==='b'?1.25:.76)*.7+.25;return {o,W,H:Hh,ax:o.h.x,ay:o.h.y-1.7,x:o.h.x,y:o.h.y-1.7};});
+  const cb={x:CB[0],y:CB[1]+.2,W:10.6*.78+.4,H:1.9*.78+.4,fixed:1};
+  for(let it=0;it<400;it++){
+    for(let i=0;i<items.length;i++){const a=items[i];
+      for(const b of [...items.slice(i+1),cb]){const dx=b.x-a.x,dy=b.y-a.y,ox=(a.W+b.W)/2-Math.abs(dx),oy=(a.H+b.H)/2-Math.abs(dy);
+        if(ox>0&&oy>0){if(oy<ox){const m=(oy/2+.01)*(dy>=0?1:-1);if(b.fixed)a.y-=2*m;else{a.y-=m;b.y+=m;}}else{const m=(ox/2+.01)*(dx>=0?1:-1);if(b.fixed)a.x-=2*m;else{a.x-=m;b.x+=m;}}}}
+      a.x+=(a.ax-a.x)*.02;a.y+=(a.ay-a.y)*.02;}}
+  for(const a of items)a.o.off=[a.x-a.o.h.x,a.y-a.o.h.y];})();
 lensBar();home();draw();city();fromHash();
 
 }
